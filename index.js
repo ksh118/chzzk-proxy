@@ -6,7 +6,7 @@ const app = express();
 app.use(cors());
 
 // 상태를 확인할 채널 ID (환경변수로도 덮어쓸 수 있게 해둠)
-const CHANNEL_ID = process.env.CHZZK_CHANNEL_ID || '00cbd24a8442854ac0b0e2d1ef884776';
+const CHANNEL_ID = process.env.CHZZK_CHANNEL_ID || 'e980f6ab9c02d2449f13a1fb55d62cb2';
 
 // 치지직 라이브 상태 조회
 app.get('/api/live-status', async (req, res) => {
